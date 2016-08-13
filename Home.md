@@ -1,5 +1,5 @@
 # Recipes for Citus Modeling
 
-[test internal link|colocated-tables]
+[test internal link|How to adapt tables for colocation in Citus]
 
 
